@@ -4,7 +4,8 @@
 //
 //      where:  ServerIP         is the IP address of the EchoServer
 //              ListenerPort     is the listener port of the EchoServer
-//
+// Change-Log
+// 2026-01-30 - V.1.1.0 - Change-Log eingefügt
 
 import java.io.*;
 import java.net.*;
@@ -13,7 +14,7 @@ public class MyEchoClient {
 
     public static void main(String[] args) throws IOException {
 
-	    String version = new String( "MyEchoClient - Version 1.0.0" );
+	    String version = new String( "MyEchoClient - Version 1.1.0" );
 	
         int myPort = 10080;
         String serverHostname = new String("127.0.0.1");
